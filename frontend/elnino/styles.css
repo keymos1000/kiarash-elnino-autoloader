@@ -500,3 +500,32 @@ h2 {
   direction: ltr;
   opacity: 0.8;
 }
+
+
+/* User-requested simplified view */
+.status-panel,
+#success-banner,
+#restart-banner,
+.console {
+  display: none !important;
+}
+
+/* Larger footer designer and phone */
+.page-footer .footer-designer {
+  margin: 14px 0 8px;
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.8;
+}
+
+.page-footer .footer-phone {
+  display: inline-block;
+  margin-top: 4px;
+  color: #ff3030;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  line-height: 1.8;
+  text-shadow: 0 0 8px rgba(255, 48, 48, 0.55);
+}
