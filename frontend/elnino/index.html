@@ -1,72 +1,147 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#000000" />
-    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
-    <title>ElNino eymenhuda's Fork - PS5 14.00 - 14.42</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <main class="page">
-      <header class="intro">
-        <div class="brand-row">
-          <img class="project-logo" src="project-logo.png" alt="ElNino" />
-          <div class="brand-copy">
-            <h1>ElNino <span class="fork-title">eymenhuda's Fork</span></h1>
-            <p class="creators">by <strong>BreadJS</strong>, <strong>Ascend</strong> &amp; <strong>GK1899</strong></p>
-            <p class="fw-detect" id="fw-detect" aria-live="polite" hidden>Detecting firmware…</p>
-          </div>
-        </div>
-        <div class="credits-area">
-          <div class="credits" aria-label="Credits">
-            <p><strong>eymenhuda's Fork</strong> — Speed &amp; UI tweaks</p>
-            <p><strong>SSN (Jaden Miller)</strong> — Gave us userland R/W</p>
-            <p><strong>TFujiwara</strong> — Gave NaN subscription for GLM 5.3</p>
-            <p><strong>discodrew</strong> — For using Claude subscription</p>
-          </div>
-          <aside class="community-thanks" aria-label="Community thanks">
-            <strong>UnknownLabs community</strong>
-            <span>Thanks for the ride and the fun calls.</span>
-          </aside>
-        </div>
-      </header>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080808" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <title>مستر دسته | نسخه 1.2.2</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
 
-      <section class="console" aria-label="Jailbreak logs">
-        <div class="console-header">
-          <div class="console-heading">
-            <span class="console-icon" aria-hidden="true">&gt;_</span>
-            <h2>Logs</h2>
-          </div>
-          <span class="console-status"><span class="status-dot" id="status-dot"></span><span id="status-text">Ready</span></span>
-        </div>
-        <div class="log-output" id="log-output" role="log" aria-live="polite" aria-relevant="additions">
-          <pre id="console"></pre>
-        </div>
-        <div class="console-footer"><span>CONSOLE OUTPUT</span><span id="log-count">native bootstrap</span></div>
-      </section>
+<body>
+  <main class="page">
 
-      <p id="success-banner" class="success-banner" role="status" hidden></p>
+    <header class="topbar">
+      <div class="topbar-brand">
+        <img class="project-logo" src="project-logo.png" alt="مستر دسته" />
+        <div>
+          <strong>مستر دسته</strong>
+          <span>نسخه 1.2.2</span>
+        </div>
+      </div>
 
-      <p id="restart-banner" class="restart-banner" role="alert" hidden>
-        Something failed &mdash; please <strong>restart your PS5</strong> and reload this page to try again.
+      <p class="fw-detect" id="fw-detect" aria-live="polite" hidden>
+        در حال شناسایی فریمور...
       </p>
-    </main>
+    </header>
 
-    <!-- Native bootstrap: load the modular src/ chain entry. src/main.js loads
-         src/core.js (the logger that writes to #console above) and the rest of the
-         chain, then runs fontranges_main(). All on-screen output goes through #console. -->
-    <script>
-      (function () {
-        // Offline autoloader: load src/main.js from the AppCache-cached page.
-        // No query string (AppCache keys include the query) and no remote
-        // fallback, so the chain works with no network and no PC.
-        const script = document.createElement('script');
-        script.src = 'src/main.js';
-        script.async = false;
-        document.body.appendChild(script);
-      })();
-    </script>
-  </body>
+    <section class="main-card">
+
+      <h1>مستر دسته</h1>
+      <p class="english-title">MESTER DASTEH</p>
+
+      <p class="brand-description">
+        دنیای ابزارها و خدمات گیمینگ
+      </p>
+
+      <div class="contact-section">
+        <span class="contact-label">INSTAGRAM</span>
+        <a class="instagram-link" href="https://instagram.com/mester_dasteh">
+          @MESTER_DASTEH
+        </a>
+      </div>
+
+      <div class="contact-section">
+        <span class="contact-label">ارتباط با ما</span>
+        <a class="phone-link" href="tel:09157604158" dir="ltr">
+          09157604158
+        </a>
+      </div>
+
+    </section>
+
+    <section class="status-panel" aria-label="وضعیت دستگاه">
+      <div class="status-heading">
+        <span class="status-indicator" id="status-dot"></span>
+        <span>وضعیت سیستم</span>
+      </div>
+
+      <div class="status-value" id="status-text" aria-live="polite">
+        آماده اجرا
+      </div>
+
+      <p class="status-description">
+        لطفاً تا پایان عملیات، صفحه را نبندید.
+      </p>
+    </section>
+
+    <p id="success-banner" class="success-banner" role="status" hidden></p>
+
+    <p id="restart-banner" class="restart-banner" role="alert" hidden>
+      عملیات با خطا مواجه شد؛ لطفاً کنسول PS5 را راه‌اندازی مجدد کنید و صفحه را دوباره بارگذاری کنید.
+    </p>
+
+    <section class="console" aria-label="گزارش فنی">
+      <div class="console-header">
+        <div class="console-heading">
+          <span class="console-icon" aria-hidden="true">&gt;_</span>
+          <h2>گزارش فنی</h2>
+        </div>
+
+        <button
+          type="button"
+          class="diagnostics-toggle"
+          id="diagnostics-toggle"
+          aria-expanded="false"
+          aria-controls="log-output"
+        >
+          نمایش گزارش
+        </button>
+      </div>
+
+      <div
+        class="log-output"
+        id="log-output"
+        role="log"
+        aria-live="polite"
+        aria-relevant="additions"
+        hidden
+      >
+        <pre id="console"></pre>
+      </div>
+
+      <div class="console-footer">
+        <span>گزارش اجرای سیستم</span>
+        <span>NATIVE BOOTSTRAP</span>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <p class="footer-version">مستر دسته | نسخه 1.2.2</p>
+      <p>ساخت و توسعه: مستر دسته</p>
+      <p>طراح و سازنده: کیارش مسلم</p>
+      <a href="tel:09154744644" dir="ltr">09154744644</a>
+      <p class="original-credits" dir="ltr">Based on the work of BreadJS · Ascend · GK1899 · eymenhuda</p>
+    </footer>
+
+  </main>
+
+  <script>
+    (function () {
+      const button = document.getElementById('diagnostics-toggle');
+      const output = document.getElementById('log-output');
+
+      if (button && output) {
+        button.addEventListener('click', function () {
+          const isExpanded = button.getAttribute('aria-expanded') === 'true';
+          output.hidden = isExpanded;
+          button.setAttribute('aria-expanded', String(!isExpanded));
+          button.textContent = isExpanded ? 'نمایش گزارش' : 'بستن گزارش';
+        });
+      }
+    })();
+  </script>
+
+  <!-- Keep original ElNino loading chain unchanged. -->
+  <script>
+    (function () {
+      const script = document.createElement('script');
+      script.src = 'src/main.js';
+      script.async = false;
+      document.body.appendChild(script);
+    })();
+  </script>
+
+</body>
 </html>
