@@ -544,3 +544,44 @@ h2 {
   margin: 0;
 }
 
+/* Khune Bazi social links: single red row */
+.contact-section.social-contact {
+  width: min(100%, 100%);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 15px 4px;
+  white-space: nowrap;
+  direction: ltr;
+}
+
+.contact-section.social-contact .contact-label,
+.contact-section.social-contact a,
+.contact-section.social-contact .contact-separator {
+  display: inline-block;
+  flex: 0 0 auto;
+  width: auto;
+  margin: 0;
+  padding: 0;
+  white-space: nowrap;
+}
+
+.contact-section.social-contact .contact-label {
+  color: #ff3030;
+  font-size: 11px;
+}
+
+.contact-section.social-contact .instagram-link,
+.contact-section.social-contact .website-link {
+  color: #ff3030;
+  font-size: 13px;
+  font-weight: 900;
+  text-decoration: none;
+}
+
+.contact-section.social-contact .contact-separator {
+  color: #ff3030;
+}
