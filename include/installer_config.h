@@ -8,4 +8,6 @@
 #define INSTALLER_LOG_PREFIX "[WKALI]"
 #define INSTALLER_PARAM_JSON "assets/param.json"
 #define INSTALLER_ICON0_PNG "assets/icon0.png"
+#define INSTALLER_PIC0_DDS "assets/pic0.dds"
+#define INSTALLER_PIC1_DDS "assets/pic1.dds"
 #define INSTALLER_CACHE_MANIFEST_ROUTE ROUTE_CACHE_MANIFEST

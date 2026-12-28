@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 ## [v1.0.7] - 2026-12-27
 
 ### Changed
+* Rebranded the installer as Khune Bazi.
+* Added a dedicated Khune Bazi installer with custom application
+  metadata, icon and 4K DDS home screen artwork.
+* Added native regression tests for installer installation,
+  repair, asset verification and failure handling.
+* Updated GitHub Actions to run both standard and native installer
+  tests before building the PS5 ELF.
 * Synced the embedded ElNino page with the latest fork optimizations:
   parallel script loading with ordered execution, minified
   `boot.fast.min.js` default boot, inlined boot helpers so `rop.js`,

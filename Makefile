@@ -13,7 +13,9 @@ LIBS := $(TARGET)/lib/libmicrohttpd.a -L$(TARGET)/lib -lpthread \
         -lSceNetCtl -lSceUserService -lSceSystemService -lSceAppInstUtil
 EMBEDDED_AUTOLOAD_H := include/embedded_autoload.h
 EMBEDDED_AUTOLOAD_C := include/embedded_autoload.c
-SRCS := src/main.c src/http_server.c $(INSTALLER_COMMON_SRCS) $(EMBEDDED_AUTOLOAD_C)
+SRCS := src/main.c src/http_server.c \
+        $(filter-out $(INSTALLER_COMMON)/app_installer.c,$(INSTALLER_COMMON_SRCS)) \
+        src/khune_bazi_installer.c $(EMBEDDED_AUTOLOAD_C)
 ELF := installer.elf
 
 # One version per make invocation, including dirty-tree builds.
@@ -54,6 +56,7 @@ test:
 # Run on Linux or in the SDK container; PS5 services are stubbed.
 test-native:
 	$(PYTHON) $(LOADER)/tools/installer_common_test.py
+	$(PYTHON) tools/test_khune_bazi_installer.py
 
 icons: $(ICONS) $(INSTALLER_LOGO)
 # Both icons are committed (generated from frontend/elnino/project-logo.png).
@@ -85,7 +88,7 @@ registry: version page $(INSTALLER_LOGO)
 	@echo "$(BUILD_VERSION)" > $(STAGE)/VERSION
 	$(PYTHON) tools/gen_file_registry.py $(STAGE) $(word 1,$(REGISTRY)) $(word 2,$(REGISTRY))
 
-$(ELF): registry icons $(SRCS) $(wildcard include/*.h) $(INSTALLER_COMMON_HEADERS) $(EMBEDDED_AUTOLOAD_C)
+$(ELF): registry icons $(SRCS) $(wildcard include/*.h) $(INSTALLER_COMMON_HEADERS) $(EMBEDDED_AUTOLOAD_C) assets/param.json assets/icon0.png assets/pic0.dds assets/pic1.dds
 	$(CC) $(CFLAGS) $(LDFLAGS) -o $@ $(SRCS) include/file_registry.c $(LIBS)
 	$(STRIP) $@
 
