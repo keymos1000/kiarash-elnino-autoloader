@@ -54,7 +54,7 @@ test:
 	node tools/test_installer.js
 
 # Run on Linux or in the SDK container; PS5 services are stubbed.
-test-native:
+test-native: version
 	$(PYTHON) $(LOADER)/tools/installer_common_test.py
 	$(PYTHON) tools/test_khune_bazi_installer.py
 
